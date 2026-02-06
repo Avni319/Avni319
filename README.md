@@ -1,24 +1,13 @@
-## 👋 Hi, I’m Avni Gupta
+# 👋 Hi, I’m Avni Gupta
 
-B.Tech CSE (AI) Student | Learning Web Development & AI/ML
-Trying to build simple things that actually work — one step at a time.
+### *B.Tech CSE (AI) Student | Aspiring Web Developer & AI/ML Engineer*
 
----
-
-## 🌱 What I’m Learning
-
-Because every day is a new bug and a new lesson
-
-* Web Development (HTML, CSS, JavaScript)
-* Basics of Machine Learning & AI
-* Backend with Node.js & Express
-* Building small projects to connect frontend + backend
+I’m a Computer Science (AI) student passionate about learning how modern web applications and intelligent systems are built.
+Currently strengthening my foundation in *frontend development, **backend APIs, and **core AI/ML concepts* while building beginner-friendly projects to apply what I learn.
 
 ---
 
-## 🛠️ Tech Stack
-
-The tools I’m using and learning right now
+## 🚀 Skills & Technologies
 
 ### *Frontend Development*
 
@@ -31,7 +20,7 @@ The tools I’m using and learning right now
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat\&logo=node.js\&logoColor=white)
 ![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat\&logo=express\&logoColor=white)
 
-### *AI / ML Basics*
+### *AI / ML Foundation*
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat\&logo=python\&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/-Machine_Learning-102230?style=flat)
@@ -44,27 +33,48 @@ The tools I’m using and learning right now
 
 ---
 
-## 🔭 Current Focus
+## 🎯 Current Learning Path
 
-What I’m building and practicing right now
+### 🌐 *Web Development*
 
-* Simple websites using HTML, CSS & JavaScript
-* Basic backend APIs in Node.js + Express
-* Learning Python and beginner ML algorithms
-* Understanding how AI connects with real applications
+* Strengthening HTML/CSS/JavaScript fundamentals
+* Building responsive and structured UI layouts
+* Understanding REST APIs and backend integration
+
+### ⚙️ *Backend & API Development*
+
+* Creating simple and structured APIs using Node.js + Express
+* Learning routing, middleware, and JSON-based APIs
+
+### 🤖 *AI & ML Foundations*
+
+* Python basics for data & AI
+* Introduction to ML algorithms, datasets, and model training
+* Understanding how AI connects to real web applications
+
+---
+
+## 📌 Goals for This Year
+
+* Build 3–5 beginner projects using *HTML/CSS/JS + Express backend*
+* Learn how to deploy simple projects online
+* Understand fundamentals of AI, ML workflow, and data handling
+* Grow into a confident full-stack + AI learner
 
 ---
 
 ## 📫 Connect with Me
 
-Let’s connect and learn together
-
-* *Email:* add your email here
-* *LinkedIn:* add your LinkedIn here
+* *Email:* [avnigupta319@gmail.com](mailto:avnigupta319@gmail.com)
+* *LinkedIn:* [https://www.linkedin.com/in/avni-gupta-ba30ba329](https://www.linkedin.com/in/avni-gupta-ba30ba329)
 
 ---
 
 ## 🌟 About Me
 
-A B.Tech CSE (AI) student who loves learning, building, and improving — one project at a time.
+I’m a curious learner who enjoys building, experimenting, and improving.
+Every project helps me understand the world of development a little better.
+My journey is just beginning — and I’m excited to grow into a skilled Web & AI developer.
+
+---
 
