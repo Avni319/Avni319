@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Avni Gupta
+ Avni Gupta
 
 ### *B.Tech CSE (AI) Student | Aspiring Web Developer & AI/ML Engineer*
 
